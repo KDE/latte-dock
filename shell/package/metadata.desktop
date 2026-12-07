@@ -40,6 +40,7 @@ Comment[ar]=صدفة موفرة لرصيف لاتيه
 Comment[az]=Latte Dok paneli üçün nəzərdə tutulan üzlük
 Comment[ca]=Intèrpret d'ordres proporcionat per l'acoblador Latte
 Comment[ca@valencia]=Intèrpret d'ordres proporcionat per l'acoblador Latte
+Comment[cs]=Shell poskytovaný Latte Dock
 Comment[da]=Skal til Latte-dokken
 Comment[de]=Shell für Latte-Dock
 Comment[el]=Κέλυφος που παρέχεται από την εφαρμογή Latte
