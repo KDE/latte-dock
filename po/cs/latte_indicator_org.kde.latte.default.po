@@ -2,21 +2,22 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Vít Pelčák <vit@pelcak.org>, 2017, 2018, 2019, 2020.
 # Vit Pelcak <vit@pelcak.org>, 2021.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 16:18+0000\n"
-"PO-Revision-Date: 2021-10-08 14:32+0200\n"
-"Last-Translator: Vit Pelcak <vit@pelcak.org>\n"
+"PO-Revision-Date: 2026-12-07 01:10+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 21.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: default/package/config/config.qml:23
 #, kde-format
@@ -33,7 +34,7 @@ msgstr "Čára"
 #: default/package/config/config.qml:46
 #, kde-format
 msgid "Show a line indicator for active items"
-msgstr "Zobrazit čarový ukazatel pro aktivní položky"
+msgstr "Zobrazit čárový indikátor u aktivních položek"
 
 #: default/package/config/config.qml:60
 #, kde-format
@@ -93,7 +94,7 @@ msgstr "Na aktivním"
 #: default/package/config/config.qml:259
 #, kde-format
 msgid "Add glow only to active task/applet indicator"
-msgstr ""
+msgstr "Přidat tlumené světlo pouze k indikátoru aktivní úlohy/apletu"
 
 #: default/package/config/config.qml:273
 #, kde-format
@@ -104,7 +105,7 @@ msgstr "Vše"
 #: default/package/config/config.qml:277
 #, kde-format
 msgid "Add glow to all task/applet indicators"
-msgstr ""
+msgstr "Přidat tlumené světlo ke všem indikátorům úloh a appletů"
 
 #: default/package/config/config.qml:299
 #, kde-format
@@ -132,6 +133,8 @@ msgid ""
 "Grouped windows show both a line and a dot when one of them is active and "
 "the Line Active Indicator is enabled"
 msgstr ""
+"U seskupených oken se zobrazí jak čára, tak tečka, pokud je jedno z nich "
+"aktivní a je zapnutý indikátor aktivního řádku"
 
 #: default/package/config/config.qml:375
 #, kde-format
