@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 16:18+0000\n"
-"PO-Revision-Date: 2026-12-07 01:13+0100\n"
+"PO-Revision-Date: 2026-12-12 01:53+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: package/contents/config/config.qml:13
 #, kde-format
@@ -32,7 +32,7 @@ msgstr "Panel"
 #: package/contents/config/config.qml:23
 #, kde-format
 msgid "Interaction"
-msgstr "interakce"
+msgstr "Interakce"
 
 #: package/contents/ui/config/ConfigAppearance.qml:55
 #, kde-format
@@ -57,7 +57,7 @@ msgstr "Odlišná barva pro minimalizovaná okna"
 #: package/contents/ui/config/ConfigAppearance.qml:157
 #, kde-format
 msgid "Indicator for active window group"
-msgstr "Ukazatel pro aktivní skupinu oken"
+msgstr "Indikátor pro aktivní skupinu oken"
 
 #: package/contents/ui/config/ConfigAppearance.qml:175
 #, kde-format

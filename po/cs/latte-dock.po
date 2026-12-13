@@ -2,64 +2,65 @@
 # This file is distributed under the same license as the PACKAGE package.
 # SPDX-FileCopyrightText: 2017, 2018, 2019, 2020, 2023, 2024, 2025 Vít Pelčák <vit@pelcak.org>
 # Vit Pelcak <vit@pelcak.org>, 2021, 2023.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 16:18+0000\n"
-"PO-Revision-Date: 2025-12-01 10:08+0100\n"
-"Last-Translator: Vit Pelcak <vit@pelcak.org>\n"
+"PO-Revision-Date: 2026-12-12 01:48+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 25.08.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Vít Pelčák"
+msgstr "Vít Pelčák,Libor Filípek"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "vit@pelcak.org"
+msgstr "vit@pelcak.org,libor.filipek@gmail.com"
 
 #: app/indicator/factory.cpp:267
 #, kde-format
 msgid "Failed to import indicator"
-msgstr ""
+msgstr "Import indikátoru se nezdařil"
 
 #: app/indicator/factory.cpp:273
 #, kde-format
 msgctxt "indicator_name, imported updated"
 msgid "%1 indicator updated successfully"
-msgstr ""
+msgstr "indikátor %1 byl úspěšně aktualizován"
 
 #: app/indicator/factory.cpp:274
 #, kde-format
 msgctxt "indicator_name, imported success"
 msgid "%1 indicator installed successfully"
-msgstr ""
+msgstr "indikátor %1 byl úspěšně nainstalován"
 
 #: app/indicator/factory.cpp:354
 #, kde-format
 msgid "Remove Indicator Confirmation"
-msgstr ""
+msgstr "Potvrzení odstranění indikátoru"
 
 #: app/indicator/factory.cpp:363
 #, kde-format
 msgid "Do you want to remove completely <b>%1</b> indicator from your system?"
-msgstr ""
+msgstr "Chcete ze svého systému úplně odstranit indikátor <b>%1</b>?"
 
 #: app/indicator/factory.cpp:373
 #, kde-format
 msgctxt "indicator_name, removed success"
 msgid "<b>%1</b> indicator removed successfully"
-msgstr "<b>%1</b> ukazatel byl úspěšně odstraněn"
+msgstr "<b>%1</b> indikátor byl úspěšně odstraněn"
 
 #: app/lattecorona.cpp:1118 app/lattecorona.cpp:1141
 #, kde-format
@@ -82,7 +83,7 @@ msgstr "Alternativní"
 #, kde-format
 msgctxt "import/export config"
 msgid "The extracted file could not be copied!!!"
-msgstr ""
+msgstr "Extrahovaný soubor se nepodařilo zkopírovat!!!"
 
 #: app/layouts/importer.cpp:329
 #, kde-format
@@ -94,7 +95,7 @@ msgstr "Soubor je špatného formátu."
 #, kde-format
 msgctxt "import/export config"
 msgid "The temp directory could not be created!!!"
-msgstr ""
+msgstr "Dočasný adresář se nepodařilo vytvořit!!!"
 
 #: app/layouts/manager.cpp:238
 #, kde-format
@@ -118,30 +119,30 @@ msgstr[2] ""
 #: app/layouts/storage.cpp:48
 #, kde-format
 msgid "Different Applets With Same Id"
-msgstr ""
+msgstr "Různé applety se stejným ID"
 
 #: app/layouts/storage.cpp:49
 #, kde-format
 msgid "Orphaned Parent Applet Of Subcontainment"
-msgstr ""
+msgstr "Osamocený nadřazený applet v podkontejneru"
 
 #: app/layouts/storage.cpp:50
 #, kde-format
 msgid "Different Applet And Containment With Same Id"
-msgstr ""
+msgstr "Různé applety a kontejnery se stejným ID"
 
 #: app/layouts/storage.cpp:51
 #, kde-format
 msgid "Orphaned Subcontainment"
-msgstr ""
+msgstr "Osamocený podkontejner"
 
 #: app/layouts/synchronizer.cpp:955
 #, kde-format
 msgid "Activating layout: <b>%2</b> ..."
 msgid_plural "Activating layouts: <b>%2</b> ..."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Aktivace rozvržení: <b>%2</b> ..."
+msgstr[1] "Aktivace rozvržení: <b>%2</b> ..."
+msgstr[2] "Aktivace rozvržení: <b>%2</b> ..."
 
 #: app/main.cpp:97
 #, kde-format
@@ -153,13 +154,13 @@ msgstr "Nahradit existující instanci Latte."
 #, kde-format
 msgctxt "command line"
 msgid "Show the debugging messages on stdout."
-msgstr ""
+msgstr "Zobrazit ladicí zprávy na standardním výstupu."
 
 #: app/main.cpp:99
 #, kde-format
 msgctxt "command line"
 msgid "Clear qml cache. It can be useful after system upgrades."
-msgstr ""
+msgstr "Vymazat mezipaměť QML. To se může hodit po aktualizacích systému."
 
 #: app/main.cpp:100
 #, kde-format
@@ -177,13 +178,13 @@ msgstr "Zakázat automatické spuštění této aplikace"
 #, kde-format
 msgctxt "command line"
 msgid "Import and load default layout on startup."
-msgstr ""
+msgstr "Importovat a načíst výchozí rozvržení při spuštění."
 
 #: app/main.cpp:103
 #, kde-format
 msgctxt "command line"
 msgid "Print available layouts"
-msgstr ""
+msgstr "Vypsat dostupné rozvržení"
 
 #: app/main.cpp:104
 #, kde-format
@@ -201,37 +202,37 @@ msgstr "Vypsat dostupné šablony rozvržení"
 #, kde-format
 msgctxt "command line"
 msgid "Load specific layout on startup."
-msgstr ""
+msgstr "Načíst konkrétní rozvržení při spuštění."
 
 #: app/main.cpp:106
 #, kde-format
 msgctxt "command line: load"
 msgid "layout_name"
-msgstr ""
+msgstr "název_rozvržení"
 
 #: app/main.cpp:107
 #, kde-format
 msgctxt "command line"
 msgid "Import and load a layout."
-msgstr ""
+msgstr "Importovat a načíst rozvržení."
 
 #: app/main.cpp:107
 #, kde-format
 msgctxt "command line: import"
 msgid "absolute_filepath"
-msgstr ""
+msgstr "absolutní_cesta_k_souboru"
 
 #: app/main.cpp:108
 #, kde-format
 msgctxt "command line"
 msgid "Suggested layout name when importing a layout file"
-msgstr ""
+msgstr "Doporučený název při importu souboru rozvržení"
 
 #: app/main.cpp:108
 #, kde-format
 msgctxt "command line: import"
 msgid "suggested_name"
-msgstr ""
+msgstr "doporučený_název"
 
 #: app/main.cpp:109
 #, kde-format
@@ -243,7 +244,7 @@ msgstr "Importovat celé nastavení."
 #, kde-format
 msgctxt "command line: import"
 msgid "file_name"
-msgstr ""
+msgstr "název_souboru"
 
 #: app/main.cpp:110
 #, kde-format
@@ -262,6 +263,8 @@ msgstr "název_šablony"
 msgctxt "command line"
 msgid "Single layout memory mode. Only one layout is active at any case."
 msgstr ""
+"Režim paměti s jedním rovržením. V daném okamžiku je aktivní pouze jedno "
+"rozvržení."
 
 #: app/main.cpp:112
 #, kde-format
@@ -270,42 +273,46 @@ msgid ""
 "Multiple layouts memory mode. Multiple layouts can be active at any time "
 "based on Activities running."
 msgstr ""
+"Režim paměti pro více rozvržení. V závislosti na spuštěných aktivitách může "
+"být kdykoli aktivních více rozvržení."
 
 #: app/main.cpp:164
 #, kde-format
 msgctxt "command line: debug-text"
 msgid "filter_debug_text"
-msgstr ""
+msgstr "text_pro_ladění_filtru"
 
 #: app/main.cpp:195
 #, kde-format
 msgid "Available layouts that can be used to start Latte:"
-msgstr ""
+msgstr "Dostupné rozvržení, která lze použít ke spuštění Latte:"
 
 #: app/main.cpp:201
 #, kde-format
 msgid "There are no available layouts, during startup Default will be used."
 msgstr ""
+"Nejsou k dispozici žádná rozvržení; při spuštění se použije výchozí "
+"rozvržení."
 
 #: app/main.cpp:213
 #, kde-format
 msgid "Available layout templates found in your system:"
-msgstr ""
+msgstr "Šablony rozvržení dostupné ve vašem systému:"
 
 #: app/main.cpp:219
 #, kde-format
 msgid "There are no available layout templates in your system."
-msgstr ""
+msgstr "Ve vašem systému nejsou k dispozici žádné šablony rozvržení."
 
 #: app/main.cpp:231
 #, kde-format
 msgid "Available dock templates found in your system:"
-msgstr ""
+msgstr "Šablony doků dostupné ve vašem systému:"
 
 #: app/main.cpp:237
 #, kde-format
 msgid "There are no available dock templates in your system."
-msgstr ""
+msgstr "Ve vašem systému nejsou k dispozici žádné šablony doků."
 
 #: app/main.cpp:269
 #, kde-format
@@ -316,17 +323,17 @@ msgstr "Toto rozvržení v systému neexistuje."
 #: app/main.cpp:324
 #, kde-format
 msgid "An instance is already running!, use --replace to restart Latte"
-msgstr ""
+msgstr "Instance již běží! K restartování Latte použijte příkaz --replace"
 
 #: app/main.cpp:346
 #, kde-format
 msgid "The configuration cannot be imported"
-msgstr ""
+msgstr "Nastavení nelze importovat"
 
 #: app/main.cpp:358 app/main.cpp:386
 #, kde-format
 msgid "The layout cannot be imported"
-msgstr ""
+msgstr "Rozvržení nelze importovat"
 
 #: app/main.cpp:486
 #, kde-format
@@ -338,6 +345,12 @@ msgid ""
 "\n"
 "\"Art in Coffee\""
 msgstr ""
+"Latte je dokovací panel založený na Plasma Frameworks, který nabízí "
+"elegantní a intuitivní prostředí pro vaše úkoly a plasmoidy. Obsah doku "
+"oživuje pomocí parabolického efektu přiblížení a snaží se být k dispozici "
+"pouze tehdy, když je to potřeba.\n"
+"\n"
+"\"Umění v kávě\""
 
 #: app/package/lattepackage.cpp:34
 #, kde-format
@@ -362,12 +375,12 @@ msgstr "Rozhraní nastavení doku"
 #: app/package/lattepackage.cpp:39
 #, kde-format
 msgid "Dock secondary configuration UI"
-msgstr ""
+msgstr "Rozhraní pro nastavení sekundárního doku"
 
 #: app/package/lattepackage.cpp:40
 #, kde-format
 msgid "Dock canvas configuration UI"
-msgstr ""
+msgstr "Rozhraní pro nastavení plátna doku"
 
 #: app/package/lattepackage.cpp:41
 #, kde-format
@@ -382,17 +395,17 @@ msgstr "Oddělovač"
 #: app/package/lattepackage.cpp:43
 #, kde-format
 msgid "Latte Trademark"
-msgstr ""
+msgstr "Ochranná známka Latte"
 
 #: app/package/lattepackage.cpp:44
 #, kde-format
 msgid "Latte Trademark Icon"
-msgstr ""
+msgstr "Ikona ochranné známky Latte"
 
 #: app/package/lattepackage.cpp:45
 #, kde-format
 msgid "Info View Window"
-msgstr ""
+msgstr "Okno s informacemi"
 
 #: app/package/lattepackage.cpp:47
 #, kde-format
@@ -417,7 +430,7 @@ msgstr "rozšířený soubor rozvržení"
 #: app/package/lattepackage.cpp:52
 #, kde-format
 msgid "system templates directory"
-msgstr ""
+msgstr "adresář systémových šablon"
 
 #: app/package/lattepackage.cpp:54
 #, kde-format
@@ -442,7 +455,7 @@ msgstr "soubor s rozšířenými přednastaveními"
 #: app/package/lattepackage.cpp:58
 #, kde-format
 msgid "multiple layouts hidden file"
-msgstr ""
+msgstr "skrytý soubor s více rozvrženími"
 
 #: app/package/lattepackage.cpp:61
 #, kde-format
@@ -478,7 +491,7 @@ msgstr "Překlady"
 #: app/settings/actionsdialog/actionsdialog.ui:14
 #, kde-format
 msgid "Context Menu Actions"
-msgstr ""
+msgstr "Akce kontextové nabídky"
 
 #. i18n: ectx: property (availableLabel), widget (KActionSelector, actionsSelector)
 #: app/settings/actionsdialog/actionsdialog.ui:24
@@ -529,17 +542,17 @@ msgstr "Přidat dok/panel"
 #: app/settings/actionsdialog/actionshandler.cpp:103
 #, kde-format
 msgid "Move Dock/Panel To Layout"
-msgstr ""
+msgstr "Přesunout dok/panel do rozvržení"
 
 #: app/settings/actionsdialog/actionshandler.cpp:110
 #, kde-format
 msgid "Export Dock/Panel as Template..."
-msgstr ""
+msgstr "Exportovat dok/panel jako šablonu..."
 
 #: app/settings/actionsdialog/actionshandler.cpp:117
 #, kde-format
 msgid "Remove Dock/Panel"
-msgstr ""
+msgstr "Odstranit dok/panel"
 
 #: app/settings/detailsdialog/colorsmodel.cpp:35
 #, kde-format
@@ -569,7 +582,7 @@ msgstr "Zelená"
 #: app/settings/detailsdialog/colorsmodel.cpp:40
 #, kde-format
 msgid "Light Sky Blue"
-msgstr ""
+msgstr "Světle nebesky modrá"
 
 #: app/settings/detailsdialog/colorsmodel.cpp:41
 #, kde-format
@@ -688,6 +701,8 @@ msgid ""
 "The settings of <b>%1</b> layout have changed.<br/>Do you want to apply the "
 "changes or discard them?"
 msgstr ""
+"Nastavení rozvržení <b>%1</b> se změnilo.<br/>Chcete změny uložit, nebo je "
+"zrušit?"
 
 #: app/settings/detailsdialog/patternwidget.cpp:48
 #, kde-format
@@ -703,22 +718,22 @@ msgstr "Systémové barvy"
 #, kde-format
 msgctxt "column for current applets"
 msgid "Current Applets"
-msgstr ""
+msgstr "Současné applety"
 
 #: app/settings/exporttemplatedialog/exporttemplatedialog.cpp:35
 #, kde-format
 msgid "Export your selected layout as template"
-msgstr ""
+msgstr "Exportovat vybrané rozvržení jako šablonu"
 
 #: app/settings/exporttemplatedialog/exporttemplatedialog.cpp:48
 #, kde-format
 msgid "Export your selected dock or panel as template"
-msgstr ""
+msgstr "Exportovat vybraný dok nebo panel jako šablonu"
 
 #: app/settings/exporttemplatedialog/exporttemplatedialog.cpp:62
 #, kde-format
 msgid "Export your selected view as template"
-msgstr ""
+msgstr "Exportovat vybraný pohled jako šablonu"
 
 #: app/settings/exporttemplatedialog/exporttemplatedialog.cpp:104
 #, kde-format
@@ -730,7 +745,7 @@ msgstr "Exportovat"
 #, kde-format
 msgctxt "export template"
 msgid "Export Again"
-msgstr ""
+msgstr "Exportovat znovu"
 
 #. i18n: ectx: property (text), widget (QPushButton, selectAllBtn)
 #: app/settings/exporttemplatedialog/exporttemplatedialog.ui:58
@@ -769,12 +784,12 @@ msgstr ""
 #: app/settings/exporttemplatedialog/exporttemplatehandler.cpp:54
 #, kde-format
 msgid "Export Layout Template"
-msgstr ""
+msgstr "Exportovat šablonu rozvržení"
 
 #: app/settings/exporttemplatedialog/exporttemplatehandler.cpp:63
 #, kde-format
 msgid "Export Dock/Panel Template"
-msgstr ""
+msgstr "Exportovat šablonu doku/panelu"
 
 #: app/settings/exporttemplatedialog/exporttemplatehandler.cpp:65
 #: app/settings/exporttemplatedialog/exporttemplatehandler.cpp:73
@@ -795,12 +810,12 @@ msgstr "Exportovat %1 šablonu"
 #: app/settings/exporttemplatedialog/exporttemplatehandler.cpp:147
 #, kde-format
 msgid "Choose Layout Template file"
-msgstr ""
+msgstr "Vyberte soubor šablony rozvržení"
 
 #: app/settings/exporttemplatedialog/exporttemplatehandler.cpp:147
 #, kde-format
 msgid "Choose View Template file"
-msgstr ""
+msgstr "Vyberte soubor šablony pohledu"
 
 #: app/settings/exporttemplatedialog/exporttemplatehandler.cpp:151
 #, kde-format
@@ -812,13 +827,13 @@ msgstr "Vybrat"
 #, kde-format
 msgctxt "layout template"
 msgid "Latte Dock Layout Template file v0.2"
-msgstr ""
+msgstr "Soubor šablony rozvržení Latte Dock v0.2"
 
 #: app/settings/exporttemplatedialog/exporttemplatehandler.cpp:165
 #, kde-format
 msgctxt "view template"
 msgid "Latte Dock View Template file v0.2"
-msgstr ""
+msgstr "Soubor šablony pohledu Latte Dock v0.2"
 
 #: app/settings/exporttemplatedialog/exporttemplatehandler.cpp:176
 #, kde-format
@@ -826,6 +841,8 @@ msgid ""
 "<i>%1</i> does not end with <i>.layout.latte</i> extension. Selected file "
 "<b>rejected</b>."
 msgstr ""
+"<i>%1</i> nekončí příponou <i>.layout.latte</i>. Vybraný soubor <b>byl "
+"zamítnut</b>."
 
 #: app/settings/exporttemplatedialog/exporttemplatehandler.cpp:186
 #, kde-format
@@ -833,12 +850,14 @@ msgid ""
 "<i>%1</i> does not end with <i>.view.latte</i> extension. Selected file "
 "<b>rejected</b>."
 msgstr ""
+"<i>%1</i> nekončí příponou <i>.view.latte</i>. Vybraný soubor <b>byl "
+"zamítnut</b>."
 
 #: app/settings/exporttemplatedialog/exporttemplatehandler.cpp:213
 #, kde-format
 msgctxt "settings:template export fail"
 msgid "Template <b>%1</b> export <b>failed</b>..."
-msgstr ""
+msgstr "Export šablony <b>%1</b> <b>selhal</b>..."
 
 #: app/settings/exporttemplatedialog/exporttemplatehandler.cpp:222
 #: app/settings/settingsdialog/settingsdialog.cpp:348
@@ -853,7 +872,7 @@ msgstr "Otevřít umístění..."
 #, kde-format
 msgctxt "settings:template export success"
 msgid "Template <b>%1</b> export succeeded..."
-msgstr ""
+msgstr "Šablona <b>%1</b> byla úspěšně exportována..."
 
 #: app/settings/exporttemplatedialog/exporttemplatehandler.cpp:298
 #, kde-format
@@ -870,7 +889,7 @@ msgstr "Přepsat soubor?"
 msgid ""
 "The settings have changed.<br/>Do you want to apply the changes or discard "
 "them?"
-msgstr ""
+msgstr "Nastavení se změnilo.<br/>Chcete změny uložit, nebo je zrušit?"
 
 #: app/settings/generic/genericdialog.cpp:73
 #, kde-format
@@ -887,12 +906,12 @@ msgstr "Skrýt"
 #, kde-format
 msgctxt "remove selected screens"
 msgid "Remove Now"
-msgstr ""
+msgstr "Odstranit nyní"
 
 #: app/settings/screensdialog/screensdialog.cpp:71
 #, kde-format
 msgid "Remove selected screen references"
-msgstr ""
+msgstr "Odstranit vybrané odkazy na obrazovky"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, ScreensDialog)
 #: app/settings/screensdialog/screensdialog.ui:14
@@ -917,15 +936,17 @@ msgid ""
 msgid_plural ""
 "You are going to <b>remove %2</b> references completely.<br/>Would you like "
 "to continue?"
-msgstr[0] ""
+msgstr[0] "Chystáte se úplně <b>odstranit %2 odkaz</b>.<br/>Chcete pokračovat?"
 msgstr[1] ""
+"Chystáte se úplně <b>odstranit %2 odkazy</b>.<br/>Chcete pokračovat?"
 msgstr[2] ""
+"Chystáte se úplně <b>odstranit %2 odkazů</b>.<br/>Chcete pokračovat?"
 
 #: app/settings/screensdialog/screenshandler.cpp:137
 #: app/settings/viewsdialog/viewshandler.cpp:527
 #, kde-format
 msgid "Approve Removal"
-msgstr ""
+msgstr "Schválit odstranění"
 
 #: app/settings/screensdialog/screensmodel.cpp:238
 #, kde-format
@@ -940,8 +961,11 @@ msgid "<b>Error:</b> There is <b>1 layout</b> that has reported errors."
 msgid_plural ""
 "<b>Error:</b> There are <b>%1 layouts</b> that have reported errors."
 msgstr[0] ""
+"<b>Chyba:</b> Existuje <b>1 rozvržení</b>, u kterého byly hlášeny chyby."
 msgstr[1] ""
+"<b>Chyba:</b> Existují <b>%1 rozvržení</b>, u kterých byly hlášeny chyby."
 msgstr[2] ""
+"<b>Chyba:</b> Existuje <b>%1 rozvržení</b>, u kterých byly hlášeny chyby."
 
 #: app/settings/settingsdialog/layoutscontroller.cpp:612
 #, kde-format
@@ -950,13 +974,19 @@ msgid "<b>Warning:</b> There is <b>1 layout</b> that has reported warnings."
 msgid_plural ""
 "<b>Warning:</b> There are <b>%1 layouts</b> that have reported warnings."
 msgstr[0] ""
+"<b>Varování:</b> Existuje 1 rozvržení<b>, u kterého bylo hlášeno varování.</"
+"b>"
 msgstr[1] ""
+"<b>Varování:</b> Existují %1 rozvržení<b>, u kterých bylo hlášeno varování.</"
+"b>"
 msgstr[2] ""
+"<b>Varování:</b> Existuje %1 rozvržení<b>, u kterých bylo hlášeno varování.</"
+"b>"
 
 #: app/settings/settingsdialog/layoutscontroller.cpp:622
 #, kde-format
 msgid "Examine..."
-msgstr ""
+msgstr "Prozkoumat..."
 
 #: app/settings/settingsdialog/layoutscontroller.cpp:640
 #, kde-format
@@ -968,8 +998,14 @@ msgid_plural ""
 "<b>Warning: %2</b> layout has reported <b>%1 warnings</b> that need your "
 "attention."
 msgstr[0] ""
+"<b>Varování: Rozvržení %2</b> nahlásilo <b>1 varování</b>, které vyžaduje "
+"vaši pozornost."
 msgstr[1] ""
+"<b>Varování: Rozvržení %2</b> nahlásilo <b>%1 varování</b>, které vyžadují "
+"vaši pozornost."
 msgstr[2] ""
+"<b>Varování: Rozvržení %2</b> nahlásilo <b>%1 varování</b>, které vyžadují "
+"vaši pozornost."
 
 #: app/settings/settingsdialog/layoutscontroller.cpp:650
 #, kde-format
@@ -977,6 +1013,7 @@ msgctxt "settings:named layout with errors"
 msgid ""
 "<b>Error: %2</b> layout has reported <b>1 error</b> that you need to repair."
 msgstr ""
+"<b>Chyba: Rozvržení %2</b> vykazuje <b>1 chybu</b>, kterou je třeba opravit."
 
 #: app/settings/settingsdialog/layoutscontroller.cpp:660
 #, kde-format
@@ -1003,11 +1040,13 @@ msgid ""
 "<b>Error: %1</b> layout has reported <b>%2</b> and <b>%3</b> that you need "
 "to repair."
 msgstr ""
+"<b>Chyba: Rozvržení %1</b> nahlásilo <b>%2</b> a <b>%3</b>, které je třeba "
+"opravit."
 
 #: app/settings/settingsdialog/layoutscontroller.cpp:788
 #, kde-format
 msgid "Dropped Raw Layout"
-msgstr ""
+msgstr "Vložené surové rozvržení"
 
 #: app/settings/settingsdialog/layoutscontroller.cpp:876
 #, kde-format
@@ -1061,7 +1100,7 @@ msgstr "Všechny aktivity"
 #: app/settings/settingsdialog/layoutsmodel.cpp:908
 #, kde-format
 msgid "Free Activities"
-msgstr "Volné aktivity..."
+msgstr "Volné aktivity"
 
 #: app/settings/settingsdialog/layoutsmodel.cpp:915
 #, kde-format
@@ -1072,17 +1111,17 @@ msgstr "Aktuální aktivita"
 #: app/settings/settingsdialog/layoutstableview.cpp:67
 #, kde-format
 msgid "Drop layout files here..."
-msgstr ""
+msgstr "Soubory s rozvržením vložte sem..."
 
 #: app/settings/settingsdialog/layoutstableview.cpp:69
 #, kde-format
 msgid "Drop raw layout text here..."
-msgstr ""
+msgstr "Vložte sem surový text rozvržení..."
 
 #: app/settings/settingsdialog/layoutstableview.cpp:71
 #, kde-format
 msgid "Unsupported data!"
-msgstr ""
+msgstr "Nepodporovaná data!"
 
 #: app/settings/settingsdialog/settingsdialog.cpp:126
 #, kde-format
@@ -1097,17 +1136,17 @@ msgstr "Nastavení importu..."
 #: app/settings/settingsdialog/settingsdialog.cpp:133
 #, kde-format
 msgid "Import your full configuration from previous backup"
-msgstr ""
+msgstr "Importovat celé nastavení z předchozí zálohy"
 
 #: app/settings/settingsdialog/settingsdialog.cpp:136
 #, kde-format
 msgid "Export Configuration..."
-msgstr ""
+msgstr "Exportovat nastavení..."
 
 #: app/settings/settingsdialog/settingsdialog.cpp:139
 #, kde-format
 msgid "Export your full configuration to create backup"
-msgstr ""
+msgstr "Exportovat celé nastavení a vytvořit zálohu"
 
 #: app/settings/settingsdialog/settingsdialog.cpp:144
 #, kde-format
@@ -1117,7 +1156,7 @@ msgstr "&Obrazovky..."
 #: app/settings/settingsdialog/settingsdialog.cpp:147
 #, kde-format
 msgid "Examing your screens and remove deprecated references"
-msgstr ""
+msgstr "Zkontrolujte své obrazovky a odstraňte zastaralé odkazy"
 
 #: app/settings/settingsdialog/settingsdialog.cpp:150
 #, kde-format
@@ -1141,12 +1180,12 @@ msgstr "Importovat"
 #, kde-format
 msgctxt "import full configuration"
 msgid "Latte Dock Full Configuration file"
-msgstr ""
+msgstr "Soubor s úplným nastavením Latte Dock"
 
 #: app/settings/settingsdialog/settingsdialog.cpp:282
 #, kde-format
 msgid "Import: Full Configuration File"
-msgstr ""
+msgstr "Import: Kompletní soubor nastavení"
 
 #: app/settings/settingsdialog/settingsdialog.cpp:283
 #, kde-format
@@ -1155,23 +1194,27 @@ msgid ""
 "settings and layouts will be lost</b>. It is advised to <b>take backup</b> "
 "first!<br>"
 msgstr ""
+"Importujete kompletní soubor nastavení. Pozor, všechna <b>aktuální nastavení "
+"a rozvržení budou ztracena</b>. Doporučujeme nejprve <b>vytvořit zálohu</b>!"
+"<br>"
 
 #: app/settings/settingsdialog/settingsdialog.cpp:287
 #, kde-format
 msgctxt "export full configuration"
 msgid "Take Backup..."
-msgstr ""
+msgstr "Vytvořit zálohu..."
 
 #: app/settings/settingsdialog/settingsdialog.cpp:289
 #, kde-format
 msgid "Export your full configuration in order to take backup"
-msgstr ""
+msgstr "Exportujte celé nastavení, abyste si vytvořili zálohu"
 
 #: app/settings/settingsdialog/settingsdialog.cpp:294
 #, kde-format
 msgid ""
 "Import your full configuration and drop all your current settings and layouts"
 msgstr ""
+"Importujte celé nastavení a přepište všechna stávající nastavení a rozvržení"
 
 #: app/settings/settingsdialog/settingsdialog.cpp:322
 #, kde-format
@@ -2383,13 +2426,13 @@ msgstr "Možnosti %1"
 #, kde-format
 msgctxt "add indicator"
 msgid "Add Indicator"
-msgstr "Přidat ukazatel"
+msgstr "Přidat indikátor"
 
 #: app/view/settings/indicatoruimanager.cpp:179
 #, kde-format
 msgctxt "add indicator file"
 msgid "Latte Indicator"
-msgstr "Ukazatel Latte"
+msgstr "Indikátor Latte"
 
 #: shell/package/contents/configuration/canvas/HeaderSettings.qml:67
 #, kde-format
@@ -2761,7 +2804,7 @@ msgstr "Poloměr"
 #, kde-format
 msgctxt "Default word abbreviation"
 msgid "Def."
-msgstr ""
+msgstr "Def."
 
 #: shell/package/contents/configuration/pages/AppearanceConfig.qml:1009
 #, kde-format
@@ -3251,7 +3294,7 @@ msgstr "x3"
 #: shell/package/contents/configuration/pages/EffectsConfig.qml:396
 #, kde-format
 msgid "Indicators"
-msgstr "Ukazatele"
+msgstr "Indikátory"
 
 #: shell/package/contents/configuration/pages/EffectsConfig.qml:397
 #, kde-format
@@ -3621,7 +3664,7 @@ msgstr ""
 #: shell/package/contents/controls/CustomIndicatorButton.qml:19
 #, kde-format
 msgid "Use %1 style for your indicators"
-msgstr "Použít %1 styl pro vaše ukazatele"
+msgstr "Použít %1 styl pro vaše indikátory"
 
 #: shell/package/contents/controls/CustomIndicatorButton.qml:114
 #, kde-format
@@ -3631,17 +3674,17 @@ msgstr "Instalovat..."
 #: shell/package/contents/controls/CustomIndicatorButton.qml:143
 #, kde-format
 msgid "Remove indicator"
-msgstr "Odstranit ukazatel"
+msgstr "Odstranit indikátor"
 
 #: shell/package/contents/controls/CustomIndicatorButton.qml:197
 #, kde-format
 msgid "Add Indicator..."
-msgstr "Přidat ukazatel"
+msgstr "Přidat indikátor..."
 
 #: shell/package/contents/controls/CustomIndicatorButton.qml:207
 #, kde-format
 msgid "Get New Indicators..."
-msgstr "Získat nové ukazatele..."
+msgstr "Získat nové indikátory..."
 
 #: shell/package/contents/controls/TypeSelection.qml:55
 #, kde-format

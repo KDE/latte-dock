@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 16:18+0000\n"
-"PO-Revision-Date: 2026-12-07 01:10+0100\n"
+"PO-Revision-Date: 2026-12-12 01:50+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: default/package/config/config.qml:23
 #, kde-format
@@ -45,7 +45,7 @@ msgstr "Tečky"
 #: default/package/config/config.qml:64
 #, kde-format
 msgid "Show a dot indicator for active items"
-msgstr "Zobrazit ukazatel tečkou pro aktivní položky"
+msgstr "Zobrazit indikátor tečkou pro aktivní položky"
 
 #: default/package/config/config.qml:81
 #, kde-format
@@ -83,7 +83,7 @@ msgstr "Tlumené světlo"
 #: default/package/config/config.qml:231
 #, kde-format
 msgid "Enable/disable indicator glow"
-msgstr "Povolit/zakázat svícení ukazatele"
+msgstr "Povolit/zakázat svícení indikátoru"
 
 #: default/package/config/config.qml:255
 #, kde-format
@@ -144,14 +144,14 @@ msgstr "Možnosti"
 #: default/package/config/config.qml:380
 #, kde-format
 msgid "Show indicators for applets"
-msgstr "Zobrazit ukazatele pro applety"
+msgstr "Zobrazit indikátory pro applety"
 
 #: default/package/config/config.qml:381
 #, kde-format
 msgid "Indicators are shown for applets"
-msgstr "Ukazatele pro applety jsou zobrazeny"
+msgstr "Indikátory pro applety jsou zobrazeny"
 
 #: default/package/config/config.qml:391
 #, kde-format
 msgid "Reverse indicator style"
-msgstr "Obrácený styl ukazatele"
+msgstr "Obrácený styl indikátoru"
