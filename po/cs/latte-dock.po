@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-24 03:11+0000\n"
-"PO-Revision-Date: 2026-12-13 09:44+0100\n"
+"PO-Revision-Date: 2026-12-14 12:32+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Poedit 3.10\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -2528,11 +2528,13 @@ msgid ""
 "Background becomes hidden except when a window is touching or the desktop "
 "background is busy"
 msgstr ""
+"Pozadí se skryje, s výjimkou případů, kdy se s ním dotýká okno nebo je "
+"pozadí plochy aktivní"
 
 #: shell/package/contents/configuration/pages/AppearanceConfig.qml:1186
 #, kde-format
 msgid "Hide background shadow for maximized windows"
-msgstr ""
+msgstr "Skrýt stín pozadí u maximalizovaných oken"
 
 #: shell/package/contents/configuration/pages/AppearanceConfig.qml:1187
 #, kde-format
@@ -2540,6 +2542,8 @@ msgid ""
 "Background shadows become hidden when an active maximized window is touching "
 "the view"
 msgstr ""
+"Stíny v pozadí se skryjí, pokud se aktivní maximalizované okno dotýká "
+"zobrazení"
 
 #: shell/package/contents/configuration/pages/AppearanceConfig.qml:1200
 #, kde-format
@@ -2549,12 +2553,13 @@ msgstr "Výjimky"
 #: shell/package/contents/configuration/pages/AppearanceConfig.qml:1207
 #, kde-format
 msgid "Prefer Plasma background and colors for expanded applets"
-msgstr ""
+msgstr "Pro rozbalené applety preferovat pozadí a barvy ve stylu Plasma"
 
 #: shell/package/contents/configuration/pages/AppearanceConfig.qml:1208
 #, kde-format
 msgid "Background becomes opaque in plasma style when applets are expanded"
 msgstr ""
+"Při rozbalení appletů se pozadí zbarví do neprůhledné barvy ve stylu Plasma"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:47
 #, kde-format
@@ -2624,12 +2629,12 @@ msgstr "Může být překryt okny"
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:489
 #, kde-format
 msgid "Windows Always Cover"
-msgstr ""
+msgstr "Okna vždy zakrýt"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:511
 #, kde-format
 msgid "On Demand Sidebar"
-msgstr ""
+msgstr "Postranní panel na vyžádání"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:512
 #, kde-format
@@ -2637,11 +2642,13 @@ msgid ""
 "Sidebar can be shown and become hidden only through an external applet, "
 "shortcut or script"
 msgstr ""
+"Postranní panel lze zobrazit a skrýt pouze pomocí externího appletu, zkratky "
+"nebo skriptu"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:516
 #, kde-format
 msgid "Auto Hide Sidebar"
-msgstr ""
+msgstr "Automaticky skrýt postranní panel"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:517
 #, kde-format
@@ -2649,6 +2656,9 @@ msgid ""
 "Sidebar can be shown only through an external applet, shortcut or script but "
 "it can also autohide itself when it does not contain mouse"
 msgstr ""
+"Postranní panel lze zobrazit pouze prostřednictvím externího appletu, "
+"zkratky nebo skriptu, ale může se také automaticky skrýt, pokud na něm není "
+"umístěna myš."
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:539
 #, kde-format
@@ -2670,19 +2680,19 @@ msgstr "Činnosti"
 #, kde-format
 msgctxt "track active window"
 msgid "Track"
-msgstr "Skladba"
+msgstr "Stopa"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:654
 #, kde-format
 msgctxt "track from current screen"
 msgid "Active Window From Current Screen"
-msgstr ""
+msgstr "Aktivní okno z aktuální obrazovky"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:655
 #, kde-format
 msgctxt "track from all screens"
 msgid "Active Window From All Screens"
-msgstr ""
+msgstr "Aktivní okno ze všech obrazovek"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:680
 #, kde-format
@@ -2700,6 +2710,8 @@ msgid ""
 "The user can use left mouse button to drag and maximized/restore last active "
 "window from empty areas"
 msgstr ""
+"Uživatel může pomocí levého tlačítka myši přetáhnout a maximalizovat či "
+"obnovit poslední aktivní okno z prázdných oblastí"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:705
 #, kde-format
@@ -2717,6 +2729,8 @@ msgid ""
 "The user can use middle mouse button to close last active window from empty "
 "areas"
 msgstr ""
+"Uživatel může pomocí prostředního tlačítka myši zavřít poslední aktivní okno "
+"z prázdných oblastí"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:732
 #, kde-format
@@ -2732,12 +2746,12 @@ msgstr "Žádná činnost"
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:739
 #, kde-format
 msgid "Cycle Through Desktops"
-msgstr ""
+msgstr "Procházení mezi plochami"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:740
 #, kde-format
 msgid "Cycle Through Activities"
-msgstr ""
+msgstr "Procházení mezi aktivitami"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:741
 #: shell/package/contents/configuration/pages/TasksConfig.qml:547
@@ -2757,7 +2771,7 @@ msgstr "Procházet a minimalizovat úlohy"
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:778
 #, kde-format
 msgid "Thin title tooltips on hovering"
-msgstr ""
+msgstr "Zobrazit popisky při najetí myší"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:779
 #, kde-format
@@ -2765,21 +2779,23 @@ msgid ""
 "Show narrow tooltips produced by Latte for items.\n"
 "These tooltips are not drawn when applets zoom effect is disabled"
 msgstr ""
+"Zobrazit popisky položek generované programem Latte pro položky.\n"
+"Tyto popisky se nezobrazí, pokud je efekt přiblížení v appletech deaktivován"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:790
 #, kde-format
 msgid "Expand popup through mouse wheel"
-msgstr ""
+msgstr "Rozbalit vyskakovací okno pomocí kolečka myši"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:791
 #, kde-format
 msgid "Show or Hide applet popup through mouse wheel action"
-msgstr ""
+msgstr "Zobrazit nebo skrýt vyskakovací okno appletu pomocí kolečka myši"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:803
 #, kde-format
 msgid "Adjust size automatically when needed"
-msgstr ""
+msgstr "Přizpůsobit velikost automaticky podle potřeby"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:804
 #, kde-format
@@ -2787,11 +2803,13 @@ msgid ""
 "Items decrease their size when exceed maximum length and increase it when "
 "they can fit in"
 msgstr ""
+"Položky se zmenší, pokud překročí maximální délku, a zvětší se, pokud se do "
+"prostoru vejdou"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:816
 #, kde-format
 msgid "Activate based on position global shortcuts"
-msgstr ""
+msgstr "Aktivace pomocí globálních klávesových zkratek podle polohy"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:817
 #, kde-format
@@ -2799,6 +2817,9 @@ msgid ""
 "This view is used for based on position global shortcuts. Take note that "
 "only one view can have that option enabled for each layout"
 msgstr ""
+"Toto zobrazení se používá pro globální klávesové zkratky založené na poloze. "
+"Upozorňujeme, že v každém rozvržení lze tuto možnost povolit pouze u jednoho "
+"zobrazení."
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:832
 #, kde-format
@@ -2808,42 +2829,44 @@ msgstr "Plovoucí"
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:844
 #, kde-format
 msgid "Always use floating gap for user interaction"
-msgstr ""
+msgstr "Pro interakci s uživatelem vždy používat plovoucí mezeru"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:845
 #, kde-format
 msgid "Floating gap is always used for applets and window interaction"
-msgstr ""
+msgstr "Pro interakci mezi applety a okny se vždy používá plovoucí mezera"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:856
 #, kde-format
 msgid "Hide floating gap for maximized windows"
-msgstr ""
+msgstr "Skrýt plovoucí mezeru u maximalizovaných oken"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:857
 #, kde-format
 msgid "Floating gap is disabled when there are maximized windows"
-msgstr ""
+msgstr "Při maximalizovaných oknech je plovoucí mezera deaktivována"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:868
 #, kde-format
 msgid "Delay floating gap hiding until mouse leaves"
-msgstr ""
+msgstr "Odložit skrytí plovoucí mezery, dokud myš neopustí oblast"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:869
 #, kde-format
 msgid "to avoid clicking on adjacent items accidentally in some cases"
 msgstr ""
+"aby se v některých případech zabránilo náhodnému kliknutí na sousední položky"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:880
 #, kde-format
 msgid "Mirror floating gap when it is shown"
-msgstr ""
+msgstr "Zrcadlit plovoucí mezeru při zobrazení"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:881
 #, kde-format
 msgid "Floating gap is mirrored when it is shown in Always Visible mode"
 msgstr ""
+"Plovoucí mezera se zrcadlí, pokud je zobrazena ve vždy viditelném režimu"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:904
 #, kde-format
@@ -2853,7 +2876,7 @@ msgstr "Prostředí"
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:913
 #, kde-format
 msgid "Activate KWin edge after hiding"
-msgstr ""
+msgstr "Aktivovat okraj KWin po skrytí"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:914
 #, kde-format
@@ -2862,11 +2885,14 @@ msgid ""
 "example an edge visual hint is shown whenever the mouse approaches the "
 "hidden view"
 msgstr ""
+"Jakmile se okno skryje, KWin obdrží pokyn ke sledování reakcí uživatele. "
+"Například se zobrazí vizuální indikátor na okraji okna, kdykoli se k němu "
+"přiblíží kurzor myši."
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:928
 #, kde-format
 msgid "Can be above fullscreen windows"
-msgstr ""
+msgstr "Může být nad okny v režimu celé obrazovky"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:929
 #, kde-format
@@ -2874,16 +2900,18 @@ msgid ""
 "BypassWindowManagerHint flag for the window. The view will be above all "
 "windows even those set as 'Always On Top'"
 msgstr ""
+"Příznak BypassWindowManagerHint pro dané okno. Zobrazení bude nad všemi "
+"okny, a to i nad těmi, u nichž je nastavena možnost 'Vždy nahoře'."
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:939
 #, kde-format
 msgid "Raise on desktop change"
-msgstr ""
+msgstr "Zvýšit při změně na ploše"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:949
 #, kde-format
 msgid "Raise on activity change"
-msgstr ""
+msgstr "Zvýšit při změně aktivity"
 
 #: shell/package/contents/configuration/pages/EffectsConfig.qml:51
 #, kde-format
@@ -2904,7 +2932,7 @@ msgstr "Výchozí barva"
 #: shell/package/contents/configuration/pages/EffectsConfig.qml:182
 #, kde-format
 msgid "Default shadow for applets"
-msgstr ""
+msgstr "Výchozí stín pro applety"
 
 #: shell/package/contents/configuration/pages/EffectsConfig.qml:197
 #, kde-format
@@ -2915,17 +2943,17 @@ msgstr "Barva motivu"
 #: shell/package/contents/configuration/pages/EffectsConfig.qml:201
 #, kde-format
 msgid "Shadow from theme color palette"
-msgstr ""
+msgstr "Stín z palety barev motivu"
 
 #: shell/package/contents/configuration/pages/EffectsConfig.qml:222
 #, kde-format
 msgid "Use set shadow color"
-msgstr ""
+msgstr "Použít nastavenou barvu stínu"
 
 #: shell/package/contents/configuration/pages/EffectsConfig.qml:265
 #, kde-format
 msgid "Please choose shadow color"
-msgstr ""
+msgstr "Vyberte prosím barvu stínu"
 
 #: shell/package/contents/configuration/pages/EffectsConfig.qml:307
 #: shell/package/contents/configuration/pages/TasksConfig.qml:280
@@ -2936,7 +2964,7 @@ msgstr "Animace"
 #: shell/package/contents/configuration/pages/EffectsConfig.qml:308
 #, kde-format
 msgid "Enable/disable all animations"
-msgstr ""
+msgstr "Zapnout/vypnout všechny animace"
 
 #: shell/package/contents/configuration/pages/EffectsConfig.qml:337
 #, kde-format
@@ -2961,7 +2989,7 @@ msgstr "Indikátory"
 #: shell/package/contents/configuration/pages/EffectsConfig.qml:397
 #, kde-format
 msgid "Enable/disable indicators"
-msgstr ""
+msgstr "Zapnout/vypnout indikátory"
 
 #: shell/package/contents/configuration/pages/EffectsConfig.qml:426
 #, kde-format
@@ -2983,7 +3011,7 @@ msgstr "Odznaky"
 #: shell/package/contents/configuration/pages/TasksConfig.qml:60
 #, kde-format
 msgid "Notifications from tasks"
-msgstr ""
+msgstr "Upozornění z úloh"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:61
 #, kde-format
@@ -3000,32 +3028,34 @@ msgstr "Informace o průběhu úloh"
 msgid ""
 "Show a progress animation for tasks e.g. when copying files with Dolphin"
 msgstr ""
+"Zobrazit animaci průběhu úloh, např. při kopírování souborů v programu "
+"Dolphin"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:82
 #, kde-format
 msgid "Audio playing from tasks"
-msgstr ""
+msgstr "Přehrávání zvuku z úloh"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:83
 #, kde-format
 msgid "Show audio playing from tasks"
-msgstr ""
+msgstr "Zobrazit přehrávaný zvuk z úloh"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:93
 #, kde-format
 msgid "Prominent color for notification badge"
-msgstr ""
+msgstr "Výrazná barva pro odznaky upozornění"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:95
 #, kde-format
 msgid ""
 "Notification badge uses a more prominent background which is usually red"
-msgstr ""
+msgstr "Odznaky upozornění mají výraznější pozadí, které je obvykle červené"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:105
 #, kde-format
 msgid "Change volume when scrolling audio badge"
-msgstr ""
+msgstr "Změna hlasitosti při posouvání odznaku přehrávání zvuku"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:107
 #, kde-format
@@ -3033,6 +3063,8 @@ msgid ""
 "The user is able to mute/unmute with click or change the volume with mouse "
 "wheel"
 msgstr ""
+"Uživatel může kliknutím ztlumit nebo zrušit ztlumení zvuku, případně "
+"nastavit hlasitost pomocí kolečka myši"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:124
 #, kde-format
@@ -3042,7 +3074,7 @@ msgstr "Interakce"
 #: shell/package/contents/configuration/pages/TasksConfig.qml:133
 #, kde-format
 msgid "Launchers are added only in current tasks applet"
-msgstr ""
+msgstr "Spouštěče se přidávají pouze do aktuálního appletu úloh"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:134
 #, kde-format
@@ -3050,6 +3082,8 @@ msgid ""
 "Launchers are added only in current tasks applet and not as regular applets "
 "or in any other applet"
 msgstr ""
+"Spouštěče se přidávají pouze do aktuálního appletu úloh a nikoli do běžných "
+"appletů ani do žádného jiného appletu"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:145
 #, kde-format
@@ -3059,12 +3093,12 @@ msgstr "Činnosti okna v kontextové nabídce"
 #: shell/package/contents/configuration/pages/TasksConfig.qml:158
 #, kde-format
 msgid "Preview window behaves as popup"
-msgstr ""
+msgstr "Okno náhledu se chová jako vyskakovací okno"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:171
 #, kde-format
 msgid "Based on position shortcuts apply only on current tasks"
-msgstr ""
+msgstr "Zkratky podle pozice se vztahují pouze na aktuální úlohy"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:173
 #, kde-format
@@ -3072,6 +3106,8 @@ msgid ""
 "Based on position global shortcuts are enabled only for current tasks and "
 "not for other applets"
 msgstr ""
+"V závislosti na pozici jsou globální zkratky povoleny pouze pro aktuální "
+"úlohy, nikoli pro ostatní applety."
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:192
 #, kde-format
@@ -3101,47 +3137,47 @@ msgstr "Zobrazit pouze úlohy ze spouštěčů"
 #: shell/package/contents/configuration/pages/TasksConfig.qml:246
 #, kde-format
 msgid "Show only launchers and hide all tasks"
-msgstr ""
+msgstr "Zobrazit pouze spouštěče a skrýt všechny úlohy"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:247
 #, kde-format
 msgid "Tasks become hidden and only launchers are shown"
-msgstr ""
+msgstr "Úlohy se skryjí a zobrazí se pouze spouštěče"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:258
 #, kde-format
 msgid "Show only grouped tasks for same application"
-msgstr ""
+msgstr "Zobrazit pouze seskupené úlohy pro stejnou aplikaci"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:259
 #, kde-format
 msgid "By default group tasks of the same application"
-msgstr ""
+msgstr "Ve výchozím nastavení se seskupují úlohy stejné aplikace"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:289
 #, kde-format
 msgid "Bounce launchers when triggered"
-msgstr ""
+msgstr "Otevřít spouštěče při spuštění"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:300
 #, kde-format
 msgid "Bounce tasks that need attention"
-msgstr ""
+msgstr "Otevřít úlohy, které vyžadují pozornost"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:311
 #, kde-format
 msgid "Slide in and out single windows"
-msgstr ""
+msgstr "Otevírání a zavírání jednotlivých oken"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:321
 #, kde-format
 msgid "Grouped tasks bounce their new windows"
-msgstr ""
+msgstr "Seskupené úlohy otevírají nová okna"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:332
 #, kde-format
 msgid "Grouped tasks slide out their closed windows"
-msgstr ""
+msgstr "Seskupené úkoly otevírají svá zavřená okna"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:351
 #, kde-format
@@ -3160,12 +3196,14 @@ msgid ""
 "Use a unique set of launchers for this view which is independent from any "
 "other view"
 msgstr ""
+"Pro toto zobrazení použít jedinečnou sadu spouštěčů, která je nezávislá na "
+"jakémkoli jiném zobrazení"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:395
 #, kde-format
 msgctxt "layout launchers group"
 msgid "Layout Group"
-msgstr ""
+msgstr "Skupina rozvržení"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:399
 #, kde-format
@@ -3174,6 +3212,9 @@ msgid ""
 "provides launchers <b>synchronization</b> between different views in the "
 "<b>same layout</b>"
 msgstr ""
+"Pro tento latteView použít aktuální sadu spouštěčů. Tato skupina zajišťuje "
+"<b>synchronizaci</b> spouštěčů mezi různými zobrazeními ve <b>stejném "
+"rozvržení</b>"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:415
 #, kde-format
@@ -3188,6 +3229,9 @@ msgid ""
 "launchers <b>synchronization</b> between different views and between "
 "<b>different layouts</b>"
 msgstr ""
+"Pro tento latteView použít globální sadu spouštěčů. Tato skupina zajišťuje "
+"<b>synchronizaci</b> spouštěčů mezi různými zobrazeními a mezi <b>různými "
+"rozvrženími</b>"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:448
 #, kde-format
@@ -3198,7 +3242,7 @@ msgstr "Rolování"
 #, kde-format
 msgid ""
 "Enable tasks scrolling when they overflow and exceed the available space"
-msgstr ""
+msgstr "Povolit rolování úloh, pokud přesahují dostupný prostor"
 
 #: shell/package/contents/configuration/pages/TasksConfig.qml:471
 #, kde-format
@@ -3327,6 +3371,7 @@ msgstr "Kliknutí pravým tlačítkem myši"
 #, kde-format
 msgid "Install indicators from KDE Online Store or local files"
 msgstr ""
+"Instalovat indikátory z internetového obchodu KDE nebo z lokálních souborů"
 
 #: shell/package/contents/controls/CustomIndicatorButton.qml:19
 #, kde-format
