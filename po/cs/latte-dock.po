@@ -482,24 +482,23 @@ msgstr "Překlady"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, ActionsDialog)
 #: app/settings/actionsdialog/actionsdialog.ui:14
-#, fuzzy, kde-format
-#| msgid "Context Menu:"
+#, kde-format
 msgid "Context Menu Actions"
-msgstr "Místní nabídka:"
+msgstr "Akce kontextové nabídky"
 
 #. i18n: ectx: property (availableLabel), widget (KActionSelector, actionsSelector)
 #: app/settings/actionsdialog/actionsdialog.ui:24
 #, kde-format
 msgctxt "actions shown only in edit mode"
 msgid "Accessible only in edit mode:"
-msgstr ""
+msgstr "Dostupné pouze v režimu úprav:"
 
 #. i18n: ectx: property (selectedLabel), widget (KActionSelector, actionsSelector)
 #: app/settings/actionsdialog/actionsdialog.ui:27
 #, kde-format
 msgctxt "actions shown always"
 msgid "Accessible always:"
-msgstr ""
+msgstr "Dostupné vždy:"
 
 #: app/settings/actionsdialog/actionshandler.cpp:61
 #, kde-format
@@ -618,10 +617,9 @@ msgstr "Chování:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, borderlessChk)
 #: app/settings/detailsdialog/detailsdialog.ui:66
-#, fuzzy, kde-format
-#| msgid "Hide floating gap for maximized windows"
+#, kde-format
 msgid "Hide window borders for maximized windows"
-msgstr "Skrýt plovoucí mezeru u maximalizovaných oken"
+msgstr "Skrýt okraje oken u maximalizovaných oken"
 
 #. i18n: ectx: property (text), widget (QLabel, iconLbl)
 #: app/settings/detailsdialog/detailsdialog.ui:115
@@ -631,18 +629,15 @@ msgstr "Ikona:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, inMenuChk)
 #: app/settings/detailsdialog/detailsdialog.ui:157
-#, fuzzy, kde-format
-#| msgctxt "layout missing"
-#| msgid "This layout doesn't exist in the system."
+#, kde-format
 msgid "Show in layouts context menu when possible"
-msgstr "Toto rozvržení v systému neexistuje."
+msgstr "Zobrazit v kontextovém nabídce rozvržení, je-li to možné"
 
 #. i18n: ectx: property (text), widget (QLabel, popUpMarginLbl)
 #: app/settings/detailsdialog/detailsdialog.ui:182
-#, fuzzy, kde-format
-#| msgid "Margins"
+#, kde-format
 msgid "PopUp Margin:"
-msgstr "Okraje"
+msgstr "Okraj vyskakovacího okna:"
 
 #. i18n: ectx: property (text), widget (QPushButton, backgroundBtn)
 #: app/settings/detailsdialog/detailsdialog.ui:201
@@ -778,6 +773,10 @@ msgid ""
 "extracted template. Make sure to not include any applets that contain "
 "personal data such as email credentials, calendar etc. "
 msgstr ""
+"<b>Vyberte pouze</b> applety, jejichž nastavení chcete zachovat v "
+"extrahované šabloně. Dbejte na to, abyste nezahrnuli žádné applety "
+"obsahující osobní údaje, jako jsou přihlašovací údaje k e-mailu, kalendář "
+"atd."
 
 #: app/settings/exporttemplatedialog/exporttemplatehandler.cpp:54
 #, kde-format
@@ -925,6 +924,9 @@ msgid ""
 "their reference. Active screens or screens used in your layouts can not be "
 "removed."
 msgstr ""
+"<b>Vyberte pouze</b> obrazovky, které jsou zastaralé a u nichž chcete "
+"odstranit odkaz. Aktivní obrazovky nebo obrazovky použité ve vašich "
+"rozvrženích nelze odstranit."
 
 #: app/settings/screensdialog/screenshandler.cpp:133
 #, kde-format
@@ -1270,14 +1272,14 @@ msgstr "Editor rozvržení"
 #: app/settings/settingsdialog/settingsdialog.ui:67
 #, kde-format
 msgid "Only one layout is applied at all times for all activities"
-msgstr ""
+msgstr "Pro všechny aktivity je vždy použito pouze jedno rozvržení"
 
 #. i18n: ectx: property (text), widget (QToolButton, singleToolBtn)
 #: app/settings/settingsdialog/settingsdialog.ui:70
 #, kde-format
 msgctxt "single layout"
 msgid "Single layout at all times"
-msgstr ""
+msgstr "Vždy pouze jedno rozvržení"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, multipleToolBtn)
 #: app/settings/settingsdialog/settingsdialog.ui:84
@@ -1286,14 +1288,15 @@ msgid ""
 "Multiple layouts can be present and active in memory at the same time for "
 "different activities"
 msgstr ""
+"V paměti může být současně přítomno a aktivních více rozvržení pro různé "
+"činnosti"
 
 #. i18n: ectx: property (text), widget (QToolButton, multipleToolBtn)
 #: app/settings/settingsdialog/settingsdialog.ui:87
-#, fuzzy, kde-format
-#| msgid "multiple layouts hidden file"
+#, kde-format
 msgctxt "multiple layouts"
 msgid "Multiple layouts based on activities"
-msgstr "skrytý soubor s více rozvrženími"
+msgstr "Více rozvržení podle aktivit"
 
 #. i18n: ectx: property (text), widget (QPushButton, switchButton)
 #: app/settings/settingsdialog/settingsdialog.ui:177
@@ -1375,13 +1378,13 @@ msgstr "Předvolby"
 #: app/settings/settingsdialog/settingsdialog.ui:540
 #, kde-format
 msgid "Provide visual feedback when layouts are activated automatically"
-msgstr ""
+msgstr "Zobrazovat vizuální zpětnou vazbu při automatické aktivaci rozvržení"
 
 #. i18n: ectx: property (text), widget (QCheckBox, infoWindowChkBox)
 #: app/settings/settingsdialog/settingsdialog.ui:543
 #, kde-format
 msgid "Show informative window for layouts automatic activation"
-msgstr ""
+msgstr "Zobrazit informační okno o automatické aktivaci rozvržení"
 
 #. i18n: ectx: property (text), widget (QLabel, parabolicEffectLbl)
 #: app/settings/settingsdialog/settingsdialog.ui:571
@@ -1431,29 +1434,29 @@ msgstr "Spustit aplikaci automaticky při každém přihlášení"
 
 #. i18n: ectx: property (text), widget (QCheckBox, autostartChkBox)
 #: app/settings/settingsdialog/settingsdialog.ui:729
-#, fuzzy, kde-format
-#| msgctxt "command line"
-#| msgid "Enable autostart for this application"
+#, kde-format
 msgid "Enable autostart during startup"
-msgstr "Povolit automatické spuštění této aplikace"
+msgstr "Povolit automatické spuštění při startu systému"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, metaPressHoldChkBox)
 #: app/settings/settingsdialog/settingsdialog.ui:752
 #, kde-format
 msgid "Press and hold ⌘ to show shortcuts badges for applets and tasks"
 msgstr ""
+"Podržte stisknutou klávesu ⌘, aby se zobrazily odznaky zkratek pro applety a "
+"úlohy"
 
 #. i18n: ectx: property (text), widget (QCheckBox, metaPressHoldChkBox)
 #: app/settings/settingsdialog/settingsdialog.ui:755
 #, kde-format
 msgid "Press and Hold ⌘ to show shortcuts badges"
-msgstr ""
+msgstr "Podržte stisknutou klávesu ⌘, aby se zobrazily odznaky zkratek"
 
 #. i18n: ectx: property (text), widget (QCheckBox, badges3DStyleChkBox)
 #: app/settings/settingsdialog/settingsdialog.ui:762
 #, kde-format
 msgid "Use 3D style for notification and shortcut badges"
-msgstr ""
+msgstr "Použít 3D styl pro upozornění a odznaky zkratek"
 
 #. i18n: ectx: property (text), widget (QCheckBox, broadcastGeomChkBox)
 #: app/settings/settingsdialog/settingsdialog.ui:841
@@ -1494,6 +1497,9 @@ msgid ""
 "Different hardware can have different delays during screen changes.\n"
 "This tracker is used in order to not lose any screen related update."
 msgstr ""
+"Různý hardware může vykazovat různá zpoždění při změnách obrazovky.\n"
+"Tento tracker se používá k tomu, aby nedocházelo ke ztrátě žádných "
+"aktualizací souvisejících s obrazovkou."
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, screenTrackerSpinBox)
 #: app/settings/settingsdialog/settingsdialog.ui:1053
@@ -1503,10 +1509,9 @@ msgstr " ms."
 
 #. i18n: ectx: property (text), widget (QLabel, trackScreensDelayLbl)
 #: app/settings/settingsdialog/settingsdialog.ui:1082
-#, fuzzy, kde-format
-#| msgid "Raise on desktop change"
+#, kde-format
 msgid "reaction delay for changes"
-msgstr "Zvýšit při změně na ploše"
+msgstr "zpoždění reakce na změny"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, noBordersForMaximizedChkBox)
 #: app/settings/settingsdialog/settingsdialog.ui:1107
@@ -1514,12 +1519,13 @@ msgstr "Zvýšit při změně na ploše"
 msgid ""
 "Activate support for borderless maximized windows between different layouts"
 msgstr ""
+"Aktivovat podporu maximalizovaných oken bez okrajů mezi různými rozvrženími"
 
 #. i18n: ectx: property (text), widget (QCheckBox, noBordersForMaximizedChkBox)
 #: app/settings/settingsdialog/settingsdialog.ui:1110
 #, kde-format
 msgid "Support borderless maximized windows in different layouts"
-msgstr ""
+msgstr "Podpora maximalizovaných oken bez okrajů v různých rozvrženích"
 
 #. i18n: ectx: property (text), widget (QLabel, appearanceLbl)
 #: app/settings/settingsdialog/settingsdialog.ui:1132
@@ -1534,12 +1540,14 @@ msgid ""
 "Forward ⌘ press from KWin to Latte in order to activate Application "
 "Launcher. It is suggested to disable that option if you remove Latte."
 msgstr ""
+"Stiskněte klávesu ⌘ při přechodu z KWin do Latte, čímž se spustí spouštěč "
+"aplikací. Pokud Latte odinstalujete, doporučujeme tuto možnost deaktivovat."
 
 #. i18n: ectx: property (text), widget (QCheckBox, metaPressChkBox)
 #: app/settings/settingsdialog/settingsdialog.ui:1182
 #, kde-format
 msgid "Press ⌘ to activate Application Launcher"
-msgstr ""
+msgstr "Stisknout klávesu ⌘ pro spuštění spouštěče aplikací"
 
 #: app/settings/settingsdialog/tablayoutshandler.cpp:112
 #, kde-format
