@@ -593,26 +593,22 @@ msgstr "小麦色"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, DetailsDialog)
 #: app/settings/detailsdialog/detailsdialog.ui:14
-#, fuzzy, kde-format
-#| msgctxt "<layout name> Details"
-#| msgid "%1 Details"
+#, kde-format
 msgid "Details"
-msgstr "%1 详情"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, behaviorLbl)
 #: app/settings/detailsdialog/detailsdialog.ui:57
 #: app/settings/settingsdialog/settingsdialog.ui:869
-#, fuzzy, kde-format
-#| msgid "Behavior"
+#, kde-format
 msgid "Behavior:"
-msgstr "行为"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, borderlessChk)
 #: app/settings/detailsdialog/detailsdialog.ui:66
-#, fuzzy, kde-format
-#| msgid "Hide floating gap for maximized windows"
+#, kde-format
 msgid "Hide window borders for maximized windows"
-msgstr "隐藏最大化窗口的浮动间距"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, iconLbl)
 #: app/settings/detailsdialog/detailsdialog.ui:115
@@ -622,71 +618,58 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, inMenuChk)
 #: app/settings/detailsdialog/detailsdialog.ui:157
-#, fuzzy, kde-format
-#| msgctxt "layout missing"
-#| msgid "This layout doesn't exist in the system."
+#, kde-format
 msgid "Show in layouts context menu when possible"
-msgstr "此布局在系统中不存在。"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, popUpMarginLbl)
 #: app/settings/detailsdialog/detailsdialog.ui:182
-#, fuzzy, kde-format
-#| msgid "Margins"
+#, kde-format
 msgid "PopUp Margin:"
-msgstr "外边距"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, backgroundBtn)
 #: app/settings/detailsdialog/detailsdialog.ui:201
-#, fuzzy, kde-format
-#| msgid "Background"
+#, kde-format
 msgid "Background..."
-msgstr "背景"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, textColorBtn)
 #: app/settings/detailsdialog/detailsdialog.ui:214
-#, fuzzy, kde-format
-#| msgctxt "theme shadow"
-#| msgid "Theme Color"
+#, kde-format
 msgid "Text Color..."
-msgstr "主题颜色"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, layoutLbl)
 #: app/settings/detailsdialog/detailsdialog.ui:388
 #: app/settings/viewsdialog/viewsdialog.ui:47
-#, fuzzy, kde-format
-#| msgid "Layout"
+#, kde-format
 msgid "Layout:"
-msgstr "布局"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, backgroundLbl)
 #: app/settings/detailsdialog/detailsdialog.ui:418
-#, fuzzy, kde-format
-#| msgid "Background"
+#, kde-format
 msgid "Background:"
-msgstr "背景"
+msgstr ""
 
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, popUpMarginSpinBox)
 #: app/settings/detailsdialog/detailsdialog.ui:507
-#, fuzzy, kde-format
-#| msgid "Disabled"
+#, kde-format
 msgid "disabled"
-msgstr "已禁用"
+msgstr ""
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, popUpMarginSpinBox)
 #: app/settings/detailsdialog/detailsdialog.ui:510
-#, fuzzy, kde-format
-#| msgctxt "number in pixels, e.g. 12 px."
-#| msgid "%1 px."
+#, kde-format
 msgid " px."
-msgstr "%1 像素."
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, customSchemeLbl)
 #: app/settings/detailsdialog/detailsdialog.ui:678
-#, fuzzy, kde-format
-#| msgctxt "layout custom colors"
-#| msgid "Layout Custom Colors"
+#, kde-format
 msgid "Custom Colors:"
-msgstr "布局自定义颜色"
+msgstr ""
 
 #: app/settings/detailsdialog/detailshandler.cpp:446
 #, kde-format
@@ -759,18 +742,15 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, fileTabLbl)
 #: app/settings/exporttemplatedialog/exporttemplatedialog.ui:82
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgid "File:"
-msgstr "文件"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, chooseBtn)
 #: app/settings/exporttemplatedialog/exporttemplatedialog.ui:102
-#, fuzzy, kde-format
-#| msgctxt "choose file"
-#| msgid "Choose"
+#, kde-format
 msgid "Choose..."
-msgstr "选择"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, noteLbl)
 #: app/settings/exporttemplatedialog/exporttemplatedialog.ui:111
@@ -911,11 +891,9 @@ msgstr "删除选中的屏幕引用"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, ScreensDialog)
 #: app/settings/screensdialog/screensdialog.ui:14
-#, fuzzy, kde-format
-#| msgctxt "column for screens"
-#| msgid "Screens"
+#, kde-format
 msgid "Screens"
-msgstr "屏幕"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, noteLbl)
 #: app/settings/screensdialog/screensdialog.ui:67
@@ -1216,18 +1194,16 @@ msgstr "<b>%1</b> 标签页的设置已更改。<br/>您想要应用或放弃更
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, SettingsDialog)
 #: app/settings/settingsdialog/settingsdialog.ui:26
-#, fuzzy, kde-format
-#| msgid "Apply Settings"
+#, kde-format
 msgctxt "latte settings window"
 msgid "Settings"
-msgstr "应用设置"
+msgstr ""
 
 #. i18n: ectx: attribute (title), widget (QWidget, layoutsTab)
 #: app/settings/settingsdialog/settingsdialog.ui:36
-#, fuzzy, kde-format
-#| msgid "Layouts"
+#, kde-format
 msgid "Layouts Editor"
-msgstr "布局"
+msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, singleToolBtn)
 #: app/settings/settingsdialog/settingsdialog.ui:67
@@ -1252,45 +1228,36 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QToolButton, multipleToolBtn)
 #: app/settings/settingsdialog/settingsdialog.ui:87
-#, fuzzy, kde-format
-#| msgid "multiple layouts hidden file"
+#, kde-format
 msgctxt "multiple layouts"
 msgid "Multiple layouts based on activities"
-msgstr "多布局隐藏文件"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, switchButton)
 #: app/settings/settingsdialog/settingsdialog.ui:177
-#, fuzzy, kde-format
-#| msgctxt "switch layout"
-#| msgid "Switch"
+#, kde-format
 msgid "Switch"
-msgstr "切换"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, activitiesButton)
 #: app/settings/settingsdialog/settingsdialog.ui:191
-#, fuzzy, kde-format
-#| msgctxt "column for layout to show which activities is assigned to"
-#| msgid "Activities"
+#, kde-format
 msgid "Activities..."
-msgstr "活动"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, newButton)
 #: app/settings/settingsdialog/settingsdialog.ui:247
-#, fuzzy, kde-format
-#| msgctxt "new layout"
-#| msgid "&New"
+#, kde-format
 msgid "New"
-msgstr "新建(&N)"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, duplicateBtn)
 #. i18n: ectx: property (text), widget (QPushButton, duplicateButton)
 #: app/settings/settingsdialog/settingsdialog.ui:258
 #: app/settings/viewsdialog/viewsdialog.ui:148
-#, fuzzy, kde-format
-#| msgctxt "duplicate layout"
-#| msgid "&Duplicate"
+#, kde-format
 msgid "Duplicate"
-msgstr "复制(&D)"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, removeButton)
 #: app/settings/settingsdialog/settingsdialog.ui:272
@@ -1308,35 +1275,27 @@ msgstr "已启用"
 
 #. i18n: ectx: property (text), widget (QPushButton, readOnlyButton)
 #: app/settings/settingsdialog/settingsdialog.ui:310
-#, fuzzy, kde-format
-#| msgctxt "read only layout"
-#| msgid "&Read Only"
+#, kde-format
 msgid "Read Only"
-msgstr "只读(&R)"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, detailsButton)
 #: app/settings/settingsdialog/settingsdialog.ui:356
-#, fuzzy, kde-format
-#| msgctxt "layout details"
-#| msgid "De&tails..."
+#, kde-format
 msgid "Details..."
-msgstr "详细信息(&T)..."
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, importButton)
 #: app/settings/settingsdialog/settingsdialog.ui:438
-#, fuzzy, kde-format
-#| msgctxt "import dock/panel"
-#| msgid "&Import..."
+#, kde-format
 msgid "Import..."
-msgstr "导入(&I)..."
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, exportButton)
 #: app/settings/settingsdialog/settingsdialog.ui:452
-#, fuzzy, kde-format
-#| msgctxt "export template"
-#| msgid "Export"
+#, kde-format
 msgid "Export..."
-msgstr "导出"
+msgstr ""
 
 #. i18n: ectx: property (shortcut), widget (QPushButton, exportButton)
 #: app/settings/settingsdialog/settingsdialog.ui:459
@@ -1403,11 +1362,9 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, autostartChkBox)
 #: app/settings/settingsdialog/settingsdialog.ui:729
-#, fuzzy, kde-format
-#| msgctxt "command line"
-#| msgid "Enable autostart for this application"
+#, kde-format
 msgid "Enable autostart during startup"
-msgstr "启用此应用程序的自动启动"
+msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, metaPressHoldChkBox)
 #: app/settings/settingsdialog/settingsdialog.ui:752
@@ -1441,25 +1398,21 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, actionsLbl)
 #: app/settings/settingsdialog/settingsdialog.ui:936
-#, fuzzy, kde-format
-#| msgid "Actions"
+#, kde-format
 msgid "Actions:"
-msgstr "操作"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, contextMenuActionsBtn)
 #: app/settings/settingsdialog/settingsdialog.ui:968
-#, fuzzy, kde-format
-#| msgid "Actions"
+#, kde-format
 msgid "Actions..."
-msgstr "操作"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, screensLbl)
 #: app/settings/settingsdialog/settingsdialog.ui:1011
-#, fuzzy, kde-format
-#| msgctxt "column for screens"
-#| msgid "Screens"
+#, kde-format
 msgid "Screens:"
-msgstr "屏幕"
+msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, screenTrackerSpinBox)
 #. i18n: ectx: property (toolTip), widget (QLabel, trackScreensDelayLbl)
@@ -1479,10 +1432,9 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, trackScreensDelayLbl)
 #: app/settings/settingsdialog/settingsdialog.ui:1082
-#, fuzzy, kde-format
-#| msgid "Raise on desktop change"
+#, kde-format
 msgid "reaction delay for changes"
-msgstr "切换桌面时弹出"
+msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, noBordersForMaximizedChkBox)
 #: app/settings/settingsdialog/settingsdialog.ui:1107
@@ -1499,10 +1451,9 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, appearanceLbl)
 #: app/settings/settingsdialog/settingsdialog.ui:1132
-#, fuzzy, kde-format
-#| msgid "Appearance"
+#, kde-format
 msgid "Appearance:"
-msgstr "外观"
+msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, metaPressChkBox)
 #: app/settings/settingsdialog/settingsdialog.ui:1179
@@ -2056,11 +2007,9 @@ msgstr "立即应用所有停靠栏/面板更改"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, ViewsDialog)
 #: app/settings/viewsdialog/viewsdialog.ui:14
-#, fuzzy, kde-format
-#| msgctxt "<layout name> Docks/Panels"
-#| msgid "%1 Docks/Panels"
+#, kde-format
 msgid "Docks/Panels"
-msgstr "%1 停靠栏/面板"
+msgstr ""
 
 #: app/settings/viewsdialog/viewshandler.cpp:69
 #, kde-format

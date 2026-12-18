@@ -1394,35 +1394,28 @@ msgstr "Parabolický efekt:"
 
 #. i18n: ectx: property (text), widget (QToolButton, smallParabolicBtn)
 #: app/settings/settingsdialog/settingsdialog.ui:603
-#, fuzzy, kde-format
-#| msgctxt "small spread"
-#| msgid "Small"
+#, kde-format
 msgctxt "small spread"
 msgid "Small"
 msgstr "Malý"
 
 #. i18n: ectx: property (text), widget (QToolButton, mediumParabolicBtn)
 #: app/settings/settingsdialog/settingsdialog.ui:631
-#, fuzzy, kde-format
-#| msgctxt "medium spread"
-#| msgid "Medium"
+#, kde-format
 msgctxt "medium spread"
 msgid "Medium"
 msgstr "Střední"
 
 #. i18n: ectx: property (text), widget (QToolButton, largeParabolicBtn)
 #: app/settings/settingsdialog/settingsdialog.ui:659
-#, fuzzy, kde-format
-#| msgctxt "large spread"
-#| msgid "Large"
+#, kde-format
 msgctxt "large spread"
 msgid "Large"
 msgstr "Velký"
 
 #. i18n: ectx: property (text), widget (QLabel, parabolicSpreadLbl)
 #: app/settings/settingsdialog/settingsdialog.ui:669
-#, fuzzy, kde-format
-#| msgid "spread"
+#, kde-format
 msgid "spread"
 msgstr "rozptyl"
 

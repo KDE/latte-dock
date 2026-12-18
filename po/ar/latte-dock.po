@@ -1391,28 +1391,35 @@ msgstr "تأثير قطع مكافئ:"
 
 #. i18n: ectx: property (text), widget (QToolButton, smallParabolicBtn)
 #: app/settings/settingsdialog/settingsdialog.ui:603
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "small spread"
+#| msgid "Small"
 msgctxt "small spread"
 msgid "Small"
 msgstr "صغيرة"
 
 #. i18n: ectx: property (text), widget (QToolButton, mediumParabolicBtn)
 #: app/settings/settingsdialog/settingsdialog.ui:631
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "medium spread"
+#| msgid "Medium"
 msgctxt "medium spread"
 msgid "Medium"
 msgstr "متوسط"
 
 #. i18n: ectx: property (text), widget (QToolButton, largeParabolicBtn)
 #: app/settings/settingsdialog/settingsdialog.ui:659
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "large spread"
+#| msgid "Large"
 msgctxt "large spread"
 msgid "Large"
 msgstr "كبير"
 
 #. i18n: ectx: property (text), widget (QLabel, parabolicSpreadLbl)
 #: app/settings/settingsdialog/settingsdialog.ui:669
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "spread"
 msgid "spread"
 msgstr "الانتشار"
 
