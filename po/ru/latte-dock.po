@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 16:18+0000\n"
-"PO-Revision-Date: 2026-11-11 22:56+0200\n"
+"PO-Revision-Date: 2026-12-19 10:02+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -3129,7 +3129,7 @@ msgstr "Отслеживать:"
 #, kde-format
 msgctxt "track from current screen"
 msgid "Active Window From Current Screen"
-msgstr "Активное окно c текущего экрана"
+msgstr "Активное окно с текущего экрана"
 
 #: shell/package/contents/configuration/pages/BehaviorConfig.qml:641
 #, kde-format
