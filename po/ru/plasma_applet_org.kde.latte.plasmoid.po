@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 09:01+0000\n"
-"PO-Revision-Date: 2022-06-26 10:10+0300\n"
+"PO-Revision-Date: 2026-12-19 10:03+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -95,7 +95,7 @@ msgstr "Показывать красную линию на лимите, нео
 msgid ""
 "For the disabled settings you should use the Latte Dock Configuration Window"
 msgstr ""
-"Для отключенных настроек вы должны использовать окно настройки Latte Dock"
+"Для отключённых настроек вы должны использовать окно настройки Latte Dock"
 
 #: package/contents/ui/config/ConfigInteraction.qml:46
 #, kde-format
